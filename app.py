@@ -7,7 +7,7 @@ Original file is located at
     https://colab.research.google.com/drive/1gykK0UJ1EYimzYJfLjGRvAdH0bc9Bxtf
 """
 
-!pip install streamlit pandas numpy plotly
+
 
 """### 1. Page Configuration
 Configure the browser page title, icon, and layout for the Carolinas Flight Dashboard.
