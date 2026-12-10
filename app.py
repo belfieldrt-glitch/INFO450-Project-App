@@ -40,7 +40,7 @@ st.write(
     "and flight delays across the Carolinas."
 )
 
-st.caption("Created by: Ryan, Laci, Sri, and David | INFO 450")
+st.caption("Created by: Ryan, Laci, Sri, and Daniel | INFO 450")
 st.divider()
 
 """### Interactive Sidebar and Airport Filters
