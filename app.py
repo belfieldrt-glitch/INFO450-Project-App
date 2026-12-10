@@ -43,7 +43,7 @@ st.write(
 st.caption("Created by: Ryan, Laci, Sri, and David | INFO 450")
 st.divider()
 
-"""### 4. Interactive Sidebar and Airport Filters
+"""### Interactive Sidebar and Airport Filters
 Create selection inputs allowing users to filter flight metrics by origin airport and operating airlines.
 """
 
@@ -73,7 +73,7 @@ completed = filtered[
 
 st.divider()
 
-"""### 5. Key Performance Indicators (KPIs)
+"""### Key Performance Indicators (KPIs)
 Calculate and render cards displaying essential metrics like overall on-time rate, cancellations, and average delays.
 """
 
@@ -100,7 +100,7 @@ else:
 
 st.divider()
 
-"""### 6. Visualizations
+"""### Visualizations
 Interactive Plotly bar charts representing airport on-time performance and delays by day of week.
 """
 
@@ -144,7 +144,7 @@ st.plotly_chart(fig2, use_container_width=True)
 
 st.divider()
 
-"""### 7. Performance Summary
+"""### Performance Summary
 Aggregate statistics to output a comprehensive reliability dataframe summarized per airline carrier.
 """
 
