@@ -192,6 +192,3 @@ df = pd.read_csv("data/flights_clean.csv")
 
 
 
-files.download("app.py")
-files.download("requirements.txt")
-files.download("data/flights_clean.csv")
