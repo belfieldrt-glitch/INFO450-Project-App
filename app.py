@@ -190,7 +190,7 @@ df = pd.read_csv("data/flights_clean.csv")
 # numpy
 # plotly
 
-from google.colab import files
+
 
 files.download("app.py")
 files.download("requirements.txt")
