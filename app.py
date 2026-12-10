@@ -9,9 +9,7 @@ Original file is located at
 
 
 
-"""### 1. Page Configuration
-Configure the browser page title, icon, and layout for the Carolinas Flight Dashboard.
-"""
+
 
 import streamlit as st
 import pandas as pd
@@ -23,9 +21,7 @@ st.set_page_config(
     layout="wide"
 )
 
-"""### 2. Data Loading with Caching
-Define a cached helper function to read and parse the cleaned flight dataset efficiently.
-"""
+
 
 @st.cache_data
 def load_data():
@@ -35,9 +31,7 @@ def load_data():
 
 df = load_data()
 
-"""### 3. Dashboard Header and Metadata
-Set up the interactive dashboard title, description, and authorship caption.
-"""
+
 
 st.title("Carolinas Flight Reliability Dashboard")
 
